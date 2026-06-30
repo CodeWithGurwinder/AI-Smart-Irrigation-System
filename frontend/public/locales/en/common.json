@@ -1,0 +1,58 @@
+{
+  "app": {
+    "name": "AgriPulse AI",
+    "tagline": "Precision Agriculture Platform"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "farms": "Farms",
+    "satellite": "Satellite",
+    "analytics": "Analytics",
+    "irrigation": "Irrigation",
+    "weather": "Weather",
+    "reports": "Reports",
+    "notifications": "Notifications",
+    "chatbot": "AI Assistant",
+    "admin": "Admin",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Sign In",
+    "register": "Create Account",
+    "email": "Email Address",
+    "password": "Password",
+    "phone": "Phone Number",
+    "fullName": "Full Name",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "otpLogin": "Login with OTP",
+    "sendOtp": "Send OTP",
+    "verifyOtp": "Verify OTP",
+    "adminLogin": "Admin Login"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "totalFarms": "Total Farms",
+    "totalArea": "Total Area",
+    "healthScore": "Health Score",
+    "stressAlerts": "Stress Alerts",
+    "pendingIrrigation": "Pending Irrigation"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "loading": "Loading...",
+    "noData": "No data available",
+    "viewAll": "View All",
+    "back": "Back",
+    "confirm": "Confirm",
+    "actions": "Actions"
+  }
+}

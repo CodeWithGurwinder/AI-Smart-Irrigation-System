@@ -1,0 +1,58 @@
+{
+  "app": {
+    "name": "AgriPulse AI",
+    "tagline": "ਸਟੀਕ ਖੇਤੀਬਾੜੀ ਪਲੇਟਫਾਰਮ"
+  },
+  "nav": {
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "farms": "ਖੇਤ",
+    "satellite": "ਸੈਟੇਲਾਈਟ",
+    "analytics": "ਵਿਸ਼ਲੇਸ਼ਣ",
+    "irrigation": "ਸਿੰਚਾਈ",
+    "weather": "ਮੌਸਮ",
+    "reports": "ਰਿਪੋਰਟਾਂ",
+    "notifications": "ਸੂਚਨਾਵਾਂ",
+    "chatbot": "AI ਸਹਾਇਕ",
+    "admin": "ਐਡਮਿਨ",
+    "settings": "ਸੈਟਿੰਗਾਂ",
+    "logout": "ਲੌਗ ਆਉਟ"
+  },
+  "auth": {
+    "login": "ਸਾਈਨ ਇਨ",
+    "register": "ਖਾਤਾ ਬਣਾਓ",
+    "email": "ਈਮੇਲ ਪਤਾ",
+    "password": "ਪਾਸਵਰਡ",
+    "phone": "ਫੋਨ ਨੰਬਰ",
+    "fullName": "ਪੂਰਾ ਨਾਮ",
+    "forgotPassword": "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?",
+    "noAccount": "ਖਾਤਾ ਨਹੀਂ ਹੈ?",
+    "hasAccount": "ਪਹਿਲਾਂ ਤੋਂ ਖਾਤਾ ਹੈ?",
+    "otpLogin": "OTP ਨਾਲ ਲੌਗਇਨ",
+    "sendOtp": "OTP ਭੇਜੋ",
+    "verifyOtp": "OTP ਪੁਸ਼ਟੀ ਕਰੋ",
+    "adminLogin": "ਐਡਮਿਨ ਲੌਗਇਨ"
+  },
+  "dashboard": {
+    "welcome": "ਵਾਪਸੀ ਤੇ ਸਵਾਗਤ",
+    "totalFarms": "ਕੁੱਲ ਖੇਤ",
+    "totalArea": "ਕੁੱਲ ਖੇਤਰ",
+    "healthScore": "ਸਿਹਤ ਸਕੋਰ",
+    "stressAlerts": "ਤਣਾਅ ਅਲਰਟ",
+    "pendingIrrigation": "ਬਕਾਇਆ ਸਿੰਚਾਈ"
+  },
+  "common": {
+    "save": "ਸੇਵ ਕਰੋ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "delete": "ਮਿਟਾਓ",
+    "edit": "ਸੰਪਾਦਨ",
+    "create": "ਬਣਾਓ",
+    "search": "ਖੋਜੋ",
+    "filter": "ਫਿਲਟਰ",
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+    "noData": "ਕੋਈ ਡਾਟਾ ਉਪਲਬਧ ਨਹੀਂ",
+    "viewAll": "ਸਭ ਦੇਖੋ",
+    "back": "ਵਾਪਸ",
+    "confirm": "ਪੁਸ਼ਟੀ ਕਰੋ",
+    "actions": "ਕਾਰਵਾਈਆਂ"
+  }
+}

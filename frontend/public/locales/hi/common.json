@@ -1,0 +1,58 @@
+{
+  "app": {
+    "name": "AgriPulse AI",
+    "tagline": "सटीक कृषि मंच"
+  },
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "farms": "खेत",
+    "satellite": "उपग्रह",
+    "analytics": "विश्लेषण",
+    "irrigation": "सिंचाई",
+    "weather": "मौसम",
+    "reports": "रिपोर्ट",
+    "notifications": "सूचनाएं",
+    "chatbot": "AI सहायक",
+    "admin": "व्यवस्थापक",
+    "settings": "सेटिंग्स",
+    "logout": "लॉग आउट"
+  },
+  "auth": {
+    "login": "साइन इन",
+    "register": "खाता बनाएं",
+    "email": "ईमेल पता",
+    "password": "पासवर्ड",
+    "phone": "फोन नंबर",
+    "fullName": "पूरा नाम",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "noAccount": "खाता नहीं है?",
+    "hasAccount": "पहले से खाता है?",
+    "otpLogin": "OTP से लॉगिन",
+    "sendOtp": "OTP भेजें",
+    "verifyOtp": "OTP सत्यापित करें",
+    "adminLogin": "व्यवस्थापक लॉगिन"
+  },
+  "dashboard": {
+    "welcome": "वापसी पर स्वागत",
+    "totalFarms": "कुल खेत",
+    "totalArea": "कुल क्षेत्र",
+    "healthScore": "स्वास्थ्य स्कोर",
+    "stressAlerts": "तनाव अलर्ट",
+    "pendingIrrigation": "लंबित सिंचाई"
+  },
+  "common": {
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "delete": "हटाएं",
+    "edit": "संपादित",
+    "create": "बनाएं",
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "loading": "लोड हो रहा है...",
+    "noData": "कोई डेटा उपलब्ध नहीं",
+    "viewAll": "सभी देखें",
+    "back": "वापस",
+    "confirm": "पुष्टि करें",
+    "actions": "कार्रवाई"
+  }
+}
